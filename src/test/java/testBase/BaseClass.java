@@ -23,7 +23,7 @@ public class BaseClass {
 		FileReader file=new FileReader("./src//test//resources//config.properties");
 		p=new Properties();
 		p.load(file);
-		logger=LogManager.getLogger(this.getClass());
+		//logger=LogManager.getLogger(this.getClass());
 		
 		switch(br.toLowerCase())
 		{

@@ -10,17 +10,11 @@
     <artifactId>selenium-java</artifactId>
     <version>4.54.0</version>
 </dependency>
-<!-- Source: https://mvnrepository.com/artifact/org.apache.poi/poi-scratchpad -->
+
 <dependency>
     <groupId>org.apache.poi</groupId>
-    <artifactId>poi-scratchpad</artifactId>
-    <version>6.0.0</version>
-</dependency>
-<!-- Source: https://mvnrepository.com/artifact/org.apache.poi/poi-ooxml-full -->
-<dependency>
-    <groupId>org.apache.poi</groupId>
-    <artifactId>poi-ooxml-full</artifactId>
-    <version>6.0.0</version>
+    <artifactId>poi-ooxml</artifactId>
+    <version>5.4.1</version>
 </dependency>
 <!-- Source: https://mvnrepository.com/artifact/org.apache.logging.log4j/log4j-core -->
 <dependency>

@@ -31,17 +31,17 @@ public void tearDown()
 public void login()
 {
 	try {
-	logger.info("************Starting TC_LoginPage************");
+	//logger.info("************Starting TC_LoginPage************");
 	LoginPage lp=new LoginPage(driver);
 	lp.emailaddress(p.getProperty("emailaddress"));
 	lp.password(p.getProperty("password"));
 	lp.signin();
-	logger.info("************clicked on signin************");
+	//logger.info("************clicked on signin************");
 	}
 	catch(Exception e)
 	{
-		logger.error("Test failed....");
-		logger.debug("Debug logs....");
+		//logger.error("Test failed....");
+		//logger.debug("Debug logs....");
 		//Assert.fail;
 	}
 	}
