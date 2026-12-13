@@ -2,24 +2,24 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-13T20:39:54 IST" name="Default suite" finished-at="2026-12-13T20:40:04 IST" duration-ms="10655">
+  <suite started-at="2026-12-13T21:53:26 IST" name="Suite" finished-at="2026-12-13T21:53:42 IST" duration-ms="15514">
     <groups>
     </groups>
-    <test started-at="2026-12-13T20:39:54 IST" name="Default test" finished-at="2026-12-13T20:40:04 IST" duration-ms="10655">
+    <test started-at="2026-12-13T21:53:26 IST" name="Test" finished-at="2026-12-13T21:53:42 IST" duration-ms="15514">
       <class name="testCases.TC_LoginPage">
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.TC_LoginPage@4ec4f3a0]" started-at="2026-12-13T20:39:54 IST" name="setup" finished-at="2026-12-13T20:40:03 IST" duration-ms="8916" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.TC_LoginPage@4ec4f3a0]" started-at="2026-12-13T21:53:26 IST" name="setup" finished-at="2026-12-13T21:53:40 IST" duration-ms="14378" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="login()[pri:0, instance:testCases.TC_LoginPage@4ec4f3a0]" started-at="2026-12-13T20:40:03 IST" name="login" finished-at="2026-12-13T20:40:03 IST" duration-ms="302" status="PASS">
+        <test-method signature="login()[pri:0, instance:testCases.TC_LoginPage@4ec4f3a0]" started-at="2026-12-13T21:53:41 IST" name="login" finished-at="2026-12-13T21:53:41 IST" duration-ms="89" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_LoginPage@4ec4f3a0]" started-at="2026-12-13T20:40:03 IST" name="tearDown" finished-at="2026-12-13T20:40:04 IST" duration-ms="1280" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_LoginPage@4ec4f3a0]" started-at="2026-12-13T21:53:41 IST" name="tearDown" finished-at="2026-12-13T21:53:42 IST" duration-ms="947" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- testCases.TC_LoginPage -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
 </testng-results>
